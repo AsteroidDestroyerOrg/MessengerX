@@ -1,0 +1,138 @@
+/* General Chat Container */
+.chat-container {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #1e1e1e;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Header */
+  .chat-header {
+    color: #00bfff;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  /* Sign-In & Sign-Out Buttons */
+  .auth-button {
+    padding: 10px 15px;
+    background-color: #007aff;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }
+  .auth-button.sign-out {
+    background-color: #f44336;
+    margin-bottom: 10px;
+  }
+  
+  /* Chat Partner Selection */
+  .chat-partners {
+    text-align: left;
+    margin-top: 10px;
+  }
+  .chat-partner {
+    cursor: pointer;
+    margin-bottom: 10px;
+    color: #00bfff;
+  }
+  .chat-partner:hover {
+    text-decoration: underline;
+  }
+  
+  /* Chat Box */
+  .chat-box {
+    margin-top: 20px;
+    text-align: left;
+    background: #2a2a2a;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  .chat-title {
+    color: #00bfff;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  /* Messages Container */
+  .messages-container {
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    border-radius: 5px;
+    background: #333;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Message Bubbles */
+  .message {
+    display: flex;
+    margin-bottom: 10px;
+  }
+  .message.sent {
+    justify-content: flex-end;
+  }
+  .message.received {
+    justify-content: flex-start;
+  }
+  .message-bubble {
+    max-width: 70%;
+    padding: 10px;
+    border-radius: 15px;
+    color: white;
+    position: relative;
+    word-break: break-word;
+  }
+  .message.sent .message-bubble {
+    background-color: #007aff;
+    text-align: right;
+  }
+  .message.received .message-bubble {
+    background-color: #4caf50;
+    text-align: left;
+  }
+  .message-name {
+    font-size: 14px;
+    font-weight: bold;
+  }
+  .message-time {
+    font-size: 12px;
+    text-align: right;
+    margin-top: 5px;
+    opacity: 0.8;
+  }
+  
+  /* Input Box */
+  .chat-input {
+    margin-top: 10px;
+    display: flex;
+    background: #444;
+    padding: 5px;
+    border-radius: 5px;
+  }
+  .chat-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: #555;
+    color: white;
+  }
+  .chat-input button {
+    padding: 8px 15px;
+    background-color: #007aff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 5px;
+  }
